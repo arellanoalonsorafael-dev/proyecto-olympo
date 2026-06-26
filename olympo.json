@@ -1,0 +1,28 @@
+{
+  "AgentesActivos": [
+    {
+      "Alias": "Sombra",
+      "Nivel": 3,
+      "Misiones": 42,
+      "Especialidad": "Infiltración"
+    },
+    {
+      "Alias": "Rayo",
+      "Nivel": 5,
+      "Misiones": 12,
+      "Especialidad": "Ciberataque"
+    },
+    {
+      "Alias": "Espectro",
+      "Nivel": 5,
+      "Misiones": 89,
+      "Especialidad": "Extracción"
+    },
+    {
+      "Alias": "Fantasma",
+      "Nivel": 2,
+      "Misiones": 5,
+      "Especialidad": "Reconocimiento"
+    }
+  ]
+}
